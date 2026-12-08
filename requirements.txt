@@ -1,0 +1,8 @@
+numpy
+pandas
+pypdf
+scikit-learn
+google-genai
+sentence-transformers
+langchain-community
+langchain-huggingface
